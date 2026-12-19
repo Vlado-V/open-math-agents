@@ -1449,6 +1449,18 @@
       "silent": true
     },
     {
+      "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture",
+      "status": "solved",
+      "title": "Chowla’s conjecture for ordinary Liouville correlations",
+      "summary": "Vlado Vojdanovski proved that the unweighted average of the product of Liouville values tends to zero for every fixed nonempty tuple of distinct nonnegative shifts. The Lean Pool theorem OrdinaryChowla.indexedShifts proves this statement unconditionally.",
+      "date": "2026-12-18",
+      "sources": [
+        "https://github.com/LeanPool/lean-pool/blob/9504d6adfaeb62ecc14af523c53a188f58b55bd3/LeanPool/OrdinaryChowla/Main.lean#L47-L58",
+        "https://github.com/LeanPool/lean-pool/blob/9504d6adfaeb62ecc14af523c53a188f58b55bd3/LeanPool/OrdinaryChowla/Correlations.lean#L25-L31",
+        "https://hexagonmath.org/2612.02033v2"
+      ]
+    },
+    {
       "id": "Green59.green_59",
       "status": "solved",
       "title": "Green's Open Problem 59",
